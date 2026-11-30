@@ -2,17 +2,6 @@
 
 A static website ready for GitHub Pages. No npm install, build step, API key, database, or ChatGPT login is needed when hosted on GitHub Pages.
 
-## Publish on GitHub Pages
-
-1. Extract this ZIP on your computer.
-2. Upload the contents of the extracted folder to your GitHub repository. `index.html`, `research.html`, `teaching.html`, `about.html`, and `assets/` should be at the repository root, not inside an extra folder. Include `.nojekyll` if your file manager shows it.
-3. In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select **main** and **/(root)**, and save.
-4. Open the published URL once GitHub finishes deployment.
-
-All internal links, images, stylesheets, fonts, and citations use relative paths. The same files work for a personal site (`username.github.io`) or a project site (`username.github.io/repository/`). Pages also work locally by opening `index.html`.
-
-## Update your content
-
 - `index.html` — About me, biography, portrait, mountain photograph, interests, and collaboration contact.
 - `research.html` — papers, summaries, links, and research interests.
 - `teaching.html` — Fall 2026 and Spring 2027 courses, resources, and the calculus demonstration.
